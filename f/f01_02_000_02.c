@@ -19,7 +19,7 @@ with you.");
         BGMPlay("BGM_C02_SASSA_A",0.01);
         ChOpen(2,254,0,0,4,#1,#1,0,0);
         VoicePlay("F010200002_02_010");
-        MsgDisp("Sassa","Right now?");
+        MsgDisp("Sassa","Hey, are you going home right now?");
         MsgDisp("主人公","Yeah. Let's go together.");
         break ;
         case 4:
